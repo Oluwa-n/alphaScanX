@@ -152,4 +152,4 @@ setInterval(async () => {
   await scanCoinGecko(adminChatId);
   await delay(2000); // small delay to avoid spam
   await scanCoinMarketCap(adminChatId);
-}, 1 * 60 * 1000); // every 1 min
+}, 30 * 60 * 1000); // every 30 mins
